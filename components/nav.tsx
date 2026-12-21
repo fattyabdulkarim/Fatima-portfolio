@@ -1,0 +1,5 @@
+'use client';
+import Link from 'next/link';
+import {useState} from 'react';
+import {Moon,Sun,Menu,X} from 'lucide-react';
+export function Nav(){const [dark,setDark]=useState(false);const [open,setOpen]=useState(false);function toggle(){const next=!dark;setDark(next);document.documentElement.dataset.theme=next?'dark':'light';}return <header className="nav-wrap"><nav className="nav"><Link className="wordmark" href="/">FG<span>.</span></Link><div className={`nav-links ${open?'show':''}`}><Link href="/#work" onClick={()=>setOpen(false)}>Work</Link><Link href="/#about" onClick={()=>setOpen(false)}>About</Link><Link href="/#contact" onClick={()=>setOpen(false)}>Contact</Link></div><div className="nav-actions"><button className="icon-button" aria-label="Toggle theme" onClick={toggle}>{dark?<Sun size={18}/>:<Moon size={18}/>}</button><button className="icon-button mobile-menu" aria-label="Toggle menu" onClick={()=>setOpen(!open)}>{open?<X size={19}/>:<Menu size={19}/>}</button><Link className="nav-cta" href="/#contact">Let’s talk <span>↗</span></Link></div></nav></header>}

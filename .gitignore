@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+.env*.local
+.vercel
+
+# Local backup and private environment files
+app_backup/
+.env
