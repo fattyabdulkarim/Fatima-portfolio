@@ -117,7 +117,7 @@ export default function Home() {
 
           <div className="hero-location">
             <span className="location-dot"></span>
-            Based in the United Kingdom · Open to opportunities
+            Based in Telford, United Kingdom · Open to opportunities
           </div>
         </div>
 
@@ -330,7 +330,7 @@ export default function Home() {
           <div className="showcase-actions">
             <a href="/projects/nexora-care">View case study ↗</a>
             <a className="live-demo" href="/projects/nexora-care#demo">
-              ● Live demo
+              ● Interactive demo
             </a>
           </div>
         </div>
@@ -375,7 +375,7 @@ export default function Home() {
           <div className="showcase-actions">
             <a href="/projects/dime-logistics">View case study ↗</a>
             <a className="live-demo" href="/projects/dime-logistics#demo">
-              ● Live demo
+              ● Interactive demo
             </a>
           </div>
         </div>
@@ -409,9 +409,9 @@ export default function Home() {
           </p>
 
           <div className="showcase-metrics">
-            <div><strong>ML</strong><span>Classification</span></div>
-            <div><strong>Python</strong><span>Technology</span></div>
-            <div><strong>Model</strong><span>Evaluation</span></div>
+            <div><strong>87.66%</strong><span>Average precision</span></div>
+            <div><strong>96%</strong><span>Precision</span></div>
+            <div><strong>82%</strong><span>Recall</span></div>
           </div>
 
           <div className="showcase-tags">
@@ -422,7 +422,7 @@ export default function Home() {
           <div className="showcase-actions">
             <a href="/projects/fraud-detection">View case study ↗</a>
             <a className="live-demo" href="/projects/fraud-detection#demo">
-              ● Live demo
+              ● Interactive demo
             </a>
           </div>
         </div>
