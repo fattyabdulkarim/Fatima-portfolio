@@ -1404,3 +1404,6 @@ h2 em {
   border-color: #e5b85c;
   font-weight: 600;
 }
+.interactive-demo {
+  scroll-margin-top: 100px;
+}
