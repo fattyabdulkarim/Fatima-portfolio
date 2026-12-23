@@ -8,7 +8,7 @@ const projectData = {
   
 "nexora-care": {
   category: "HEALTHCARE ANALYTICS & MACHINE LEARNING",
-  title: "Nexora Care",
+  title: "Nexora Care", github: "https://github.com/fattyabdulkarim/Nexora-Care-Forecasting-Copy",
   subtitle:
     "Forecasting healthcare appointment demand to support smarter operational planning.",
   problem:
@@ -39,7 +39,7 @@ const projectData = {
   
 "dime-logistics": {
   category: "LOGISTICS ANALYTICS & PREDICTIVE MODELLING",
-  title: "Dime Logistics",
+  title: "Dime Logistics", github: "https://github.com/fattyabdulkarim/dime-logistics-delivery-analysis",
   subtitle:
     "Investigating delivery delays and exploring predictive modelling for logistics operations.",
   problem:
@@ -67,7 +67,7 @@ const projectData = {
   
 "fraud-detection": {
   category: "FRAUD DETECTION & MACHINE LEARNING",
-  title: "Fraud Detection",
+  title: "Fraud Detection", github: "https://github.com/fattyabdulkarim/fraud-detection",
   subtitle:
     "Using machine learning to identify suspicious transactions and reduce financial risk.",
   problem:
@@ -219,7 +219,7 @@ export default function ProjectPage() {
 )}
 
       
-      <section className="interactive-demo">
+      <section id="demo" className="interactive-demo">
         <p className="project-eyebrow">INTERACTIVE EXPERIENCE</p>
         <h2>{project.demoTitle}</h2>
         <p className="demo-note">
@@ -324,12 +324,12 @@ export default function ProjectPage() {
         <p>INTERESTED IN THE TECHNICAL DETAILS?</p>
         <h2>Explore the code.</h2>
         <a
-          href="https://github.com/fattyabdulkarim"
+          href={project.github}
           target="_blank"
           rel="noreferrer"
           className="project-demo-button"
         >
-          Visit my GitHub ↗
+          View code on GitHub ↗
         </a>
       </section>
     </main>
