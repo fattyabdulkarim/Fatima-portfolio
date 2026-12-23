@@ -63,32 +63,52 @@ export default function Home() {
         <div className="hero-copy">
           <p className="eyebrow">HELLO THERE! I'M FATIMA</p>
 
-          <h1>
-            Turning data
-            <br />
-            into <em>meaningful</em>
-            <br />
-            decisions.
-          </h1>
+          
+<h1>
+  Turning data
+  <br />
+  into <em>meaningful</em>
+  <br />
+  decisions.
+</h1>
 
-          <p className="hero-role">
-            Data Analyst <span>&</span> Data Scientist
-          </p>
+<p className="hero-role">
+  Data Scientist <span>&</span> Data Analyst
+</p>
 
-          <p className="hero-description">
-            I transform complex information into meaningful insights,
-            practical solutions and intelligent decisions through data
-            analysis, machine learning and forecasting.
-          </p>
+<p className="hero-description">
+  I use Python, SQL and machine learning to transform complex
+  datasets into actionable insights. My work focuses on
+  predictive modelling, forecasting and data analytics,
+  helping turn data into practical solutions and better decisions.
+</p>
 
-          <div className="hero-actions">
-            <a className="primary-button" href="#projects">
-              Explore my work ↗
-            </a>
-            <a className="secondary-button" href="#about">
-              More about me
-            </a>
-          </div>
+<div className="hero-actions">
+  <a className="primary-button" href="#projects">
+    Explore my work ↗
+  </a>
+
+  <a className="secondary-button" href="#about">
+    More about me
+  </a>
+
+  <a
+    className="secondary-button"
+    href="/Fatima-Gidado-CV.pdf"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    View CV ↗
+  </a>
+
+  <a
+    className="secondary-button"
+    href="/Fatima-Gidado-CV.pdf"
+    download="Fatima-Gidado-CV.pdf"
+  >
+    Download CV ↓
+  </a>
+</div>
 
           <div className="hero-location">
             <span className="location-dot"></span>
@@ -123,52 +143,59 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section services-section" id="services">
-        <p className="section-label">01 — WHAT I DO</p>
-        <div className="section-heading">
-          <h2>
-            Turning questions
-            <br />
-            into <em>solutions.</em>
-          </h2>
-          <p>
-            Combining analytical thinking, technical skills and business
-            understanding to make data useful.
-          </p>
-        </div>
+      
+<section className="section services-section" id="services">
+  <p className="section-label">01 — WHAT I DO</p>
+  <div className="section-heading">
+    <h2>
+      Turning questions
+      <br />
+      into <em>solutions.</em>
+    </h2>
+    <p>
+      Using data science, analytical methods and technology
+      to solve problems, uncover insights and support better decisions.
+    </p>
+  </div>
 
-        <div className="service-grid">
-          <article className="service-card">
-            <span className="service-number">01 / ANALYTICS</span>
-            <div className="service-icon">↗</div>
-            <h3>Data Analysis & Visualisation</h3>
-            <p>
-              Exploring datasets, identifying patterns and presenting
-              findings through clear dashboards and meaningful reports.
-            </p>
-          </article>
+  <div className="service-grid">
+    <article className="service-card">
+      <span className="service-number">01 / ANALYTICS</span>
+      <div className="service-icon">↗</div>
+      <h3>Data Analysis & Visualisation</h3>
+      <p>
+        Cleaning, exploring and analysing complex datasets using
+        Python and SQL. Building insightful visualisations and
+        dashboards with Power BI and Tableau to communicate
+        findings clearly.
+      </p>
+    </article>
 
-          <article className="service-card featured-service">
-            <span className="service-number">02 / INTELLIGENCE</span>
-            <div className="service-icon">⌘</div>
-            <h3>Machine Learning</h3>
-            <p>
-              Applying machine learning methods to explore patterns,
-              support predictions and solve data-driven problems.
-            </p>
-          </article>
+    <article className="service-card featured-service">
+      <span className="service-number">02 / INTELLIGENCE</span>
+      <div className="service-icon">⌘</div>
+      <h3>Machine Learning & Predictive Modelling</h3>
+      <p>
+        Developing and evaluating machine learning models for
+        classification, prediction and anomaly detection.
+        Applying techniques such as Random Forest, Logistic
+        Regression and XGBoost to data-driven problems.
+      </p>
+    </article>
 
-          <article className="service-card">
-            <span className="service-number">03 / FORECASTING</span>
-            <div className="service-icon">⌁</div>
-            <h3>Forecasting & Insights</h3>
-            <p>
-              Analysing historical trends to understand what may happen
-              next and support informed business planning.
-            </p>
-          </article>
-        </div>
-      </section>
+    <article className="service-card">
+      <span className="service-number">03 / FORECASTING</span>
+      <div className="service-icon">⌁</div>
+      <h3>Forecasting & Business Insights</h3>
+      <p>
+        Analysing historical data, identifying trends and
+        developing forecasting models to anticipate demand,
+        understand performance and support business planning.
+      </p>
+    </article>
+  </div>
+</section>
+
 
       <section className="about-section" id="about">
         <div className="about-visual">
@@ -185,17 +212,25 @@ export default function Home() {
             <br />
             <em>Curious spirit.</em>
           </h2>
-          <p>
-            I'm Fatima Ajike Gidado, a data professional with a background
-            in Computer Science and a passion for transforming data into
-            meaningful business insights.
-          </p>
-          <p>
-            My interests span data analysis, machine learning, forecasting
-            and visual storytelling. I enjoy exploring problems, working
-            with data and communicating findings in ways that support
-            better decisions.
-          </p>
+         
+           <p>
+              I'm Fatima Ajike Gidado, a Data Scientist and Data Analyst
+              based in Telford, United Kingdom, with a BSc in Computer
+              Science. I combine analytical thinking, technical skills
+              and business understanding to turn complex data into
+              meaningful insights.
+           </p>
+
+              <p>
+                  My work focuses on Python, SQL, data analysis, machine
+                  learning and predictive modelling. I have worked on
+                  projects involving healthcare forecasting, fraud detection
+                  and logistics analysis, using data to uncover patterns,
+                  evaluate models and support informed decision-making.
+                  I'm passionate about continuous learning and building
+                  practical, data-driven solutions.
+              </p>
+
 
           <div className="education">
             <span>EDUCATION</span>
