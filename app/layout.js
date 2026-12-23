@@ -1,8 +1,7 @@
-
 import "./globals.css";
 
 export const metadata = {
-  title: "Fatima Ajike Gidado | Data Analyst & Data Scientist",
+  title: "Fatima Ajike Gidado | Data Scientist & Data Analyst",
   description:
     "Portfolio of Fatima Ajike Gidado, showcasing data analysis, machine learning, forecasting and data visualisation.",
 };
