@@ -1378,3 +1378,29 @@ h2 em {
     grid-template-columns: 1fr;
   }
 }
+.showcase-card[hidden] {
+  display: none !important;
+}
+.showcase-filters button {
+  background: transparent;
+  color: #f6f1e7;
+  border: 1px solid rgba(246, 241, 231, 0.3);
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.showcase-filters button:hover {
+  border-color: #e5b85c;
+  color: #e5b85c;
+}
+
+.showcase-filters button.filter-active {
+  background: #e5b85c;
+  color: #073f3b;
+  border-color: #e5b85c;
+  font-weight: 600;
+}

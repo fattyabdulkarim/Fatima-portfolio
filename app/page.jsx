@@ -1,4 +1,8 @@
 
+"use client";
+
+import { useState } from "react";
+
 const projects = [
   {
     number: "01",
@@ -41,6 +45,7 @@ const technologies = [
 ];
 
 export default function Home() {
+    const [activeFilter, setActiveFilter] = useState("all");
   return (
     <main>
       <header className="header">
@@ -255,15 +260,45 @@ export default function Home() {
     </p>
 
     <div className="showcase-filters">
-      <span className="filter-active">All</span>
-      <span>Data Science</span>
-      <span>Analytics</span>
-      <span>Machine Learning</span>
-    </div>
+  <button
+    type="button"
+    className={activeFilter === "all" ? "filter-active" : ""}
+    onClick={() => setActiveFilter("all")}
+  >
+    All
+  </button>
+
+  <button
+    type="button"
+    className={activeFilter === "data-science" ? "filter-active" : ""}
+    onClick={() => setActiveFilter("data-science")}
+  >
+    Data Science
+  </button>
+
+  <button
+    type="button"
+    className={activeFilter === "analytics" ? "filter-active" : ""}
+    onClick={() => setActiveFilter("analytics")}
+  >
+    Analytics
+  </button>
+
+  <button
+    type="button"
+    className={activeFilter === "machine-learning" ? "filter-active" : ""}
+    onClick={() => setActiveFilter("machine-learning")}
+  >
+    Machine Learning
+  </button>
+</div>
 
     <div className="showcase-grid">
 
-      <article className="showcase-card">
+      <article
+  className="showcase-card"
+  hidden={activeFilter !== "all" && activeFilter !== "analytics"}
+>
         <div className="showcase-preview">
           <span className="featured-badge">FEATURED</span>
           <img
@@ -301,7 +336,10 @@ export default function Home() {
         </div>
       </article>
 
-      <article className="showcase-card">
+      <article
+  className="showcase-card"
+  hidden={activeFilter !== "all" && activeFilter !== "analytics"}
+>
         <div className="showcase-preview">
           <span className="featured-badge">FEATURED</span>
    
@@ -343,7 +381,14 @@ export default function Home() {
         </div>
       </article>
 
-      <article className="showcase-card">
+      <article
+  className="showcase-card"
+  hidden={
+    activeFilter !== "all" &&
+    activeFilter !== "data-science" &&
+    activeFilter !== "machine-learning"
+  }
+>
         <div className="showcase-preview">
           <span className="featured-badge">FEATURED</span>
    <div className="chart-preview">
