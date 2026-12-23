@@ -223,8 +223,8 @@ export default function ProjectPage() {
         <p className="project-eyebrow">INTERACTIVE EXPERIENCE</p>
         <h2>{project.demoTitle}</h2>
         <p className="demo-note">
-          This is an illustrative demonstration using sample inputs.
-          It is not a live connection to the original project dataset.
+          {slug === "fraud-detection" ? "This is a live model demo using sample inputs. It calls the deployed fraud model, but it is not connected to a live transaction feed or the original project dataset." : "This is an illustrative demonstration using sample inputs."}
+          {slug === "fraud-detection" ? "" : "It is not a live connection to the original project dataset."}
         </p>
 
         {slug === "nexora-care" && (

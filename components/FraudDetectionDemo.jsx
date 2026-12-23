@@ -178,7 +178,7 @@ export default function FraudDetectionDemo() {
 
           <p>
             Estimated fraud probability:{" "}
-            {(Number(result.fraud_probability) * 100).toFixed(2)}%
+            {(Number(result.fraud_probability) * 100).toFixed(2)}%</p><p>How to read this: the live model returns a probability, and the label above applies its decision threshold to that probability. So a score that looks high can still be labelled 'No fraud detected' if it falls below the threshold, which is set to balance catching fraud against false alarms.
           </p>
         </div>
       )}

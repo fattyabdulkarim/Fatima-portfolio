@@ -78,7 +78,7 @@ export default function Home() {
 </h1>
 
 <p className="hero-role">
-  Data Scientist <span>&</span> Data Analyst
+  Data Scientist{" "}<span>&</span>{" "}Data Analyst
 </p>
 
 <p className="hero-description">
@@ -130,7 +130,7 @@ export default function Home() {
           <div className="art-monogram">FG</div>
 
           <div className="art-message">
-            <span>Curiosity meets data.</span>
+            <span>Curiosity meets data.</span>{" "}
             Building insights that matter.
           </div>
 
@@ -362,7 +362,7 @@ export default function Home() {
           </p>
 
           <div className="showcase-metrics">
-            <div><strong>9,029</strong><span>Shipments</span></div>
+            <div><strong>9,029</strong><span>Shipments (8,610 eligible)</span></div>
             <div><strong>82.14%</strong><span>On-time</span></div>
             <div><strong>17.86%</strong><span>Late</span></div>
           </div>
