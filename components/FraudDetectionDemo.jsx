@@ -115,7 +115,7 @@ export default function FraudDetectionDemo() {
 
   return (
     <section className="fraud-live-demo">
-      <p className="project-eyebrow">LIVE MODEL DEMONSTRATION</p>
+      <p className="project-eyebrow">INTERACTIVE MODEL DEMONSTRATION</p>
 
       <h2>Test a transaction</h2>
 
